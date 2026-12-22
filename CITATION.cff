@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20528: Diabetes in Pregnancy 100 Years After Insulin, Perinatal Risk, and Maternal Access"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20528-diabetes-in-pregnancy-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - lean4
+  - formal-verification
+  - gestational-diabetes
+  - maternal-health
+  - perinatal-epidemiology
+  - hlth-20528

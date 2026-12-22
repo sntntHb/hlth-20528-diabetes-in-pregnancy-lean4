@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20528: Diabetes in Pregnancy 100 Years After Insulin, Perinatal Risk, and Maternal Access",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20528: Diabetes in Pregnancy 100 Years After Insulin (Retnakaran, Metabolism 2021)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "gestational-diabetes",
+    "maternal-health",
+    "perinatal-epidemiology",
+    "hlth-20528"
+  ]
+}
