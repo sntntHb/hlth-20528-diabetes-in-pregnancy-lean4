@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20528: Diabetes in Pregnancy 100 Years After Insulin, Perinatal Risk, and Maternal Access",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20528: Diabetes in Pregnancy 100 Years After Insulin (Retnakaran, Metabolism 2021)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20528: Diabetes in Pregnancy 100 Years After Insulin, Perinatal Risk, and Maternal Access",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20528</strong> (Ravi Retnakaran, <em>Diabetes in pregnancy 100 years after the discovery of insulin: Hot topics and open questions to be addressed in the coming years</em>, <em>Metabolism</em>, 2021, DOI: 10.1016/j.metabol.2021.154772), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Diabetes in Pregnancy 100 Years After Insulin, Perinatal Risk, and Maternal Access</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>gestational_glycemic_control_adverse_birth_reduction</code> shows that for cohort scale <code>M &gt; 0</code>, lowering the adverse rate from <code>r0</code> to <code>r1</code> (<code>r1 &lt; r0</code>) yields an exact reduction of <code>M(r0 − r1) &gt; 0</code>; (2) <code>postpartum_diabetes_surveillance_prevention_gain</code> shows that for baseline burden <code>I &gt; 0</code> and efficacy <code>e &gt; 0</code>, raising coverage from <code>c0</code> to <code>c1</code> (<code>c0 &lt; c1</code>) cuts residual burden <code>I(1 − e·c0)</code> by exactly <code>I·e·(c1 − c0) &gt; 0</code>; (3) <code>maternal_insulin_access_affordability_reach</code> (maternal insulin access affordability reach) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (4) <code>maternal_perinatal_cohort_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · h0 i) &lt; finSum (fun i =&gt; N i · h1 i)</code>). A concrete exact-rational witness <code>diabetes_in_pregnancy_witness</code> over <code>RatQ</code> verifies <code>B = 5000, p0 = 125, p1 = 25</code> satisfying <code>B / p1 − B / p0 = 160 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>DiabetesInPregnancyResolution.lean</code> (1,175 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20528-diabetes-in-pregnancy-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "maternal-health",
     "perinatal-epidemiology",
     "hlth-20528"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.metabol.2021.154772",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
